@@ -4,11 +4,11 @@ This wiki is the reference for how feeds are parsed and how HTML is mapped to Ca
 
 ## Contents
 
-| Page                                                             | Description                                                                                                                                               |
-| :--------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[HTML](https://github.com/Canvasflow/feed/wiki/HTML)**         | How HTML elements are matched to Canvasflow components — text, images, galleries, video, audio, buttons, social embeds, tables, and container components. |
-| **[Mappings](https://github.com/Canvasflow/feed/wiki/Mappings)** | The `Params`/`Mapping` configuration model: filters, match modes, excludes, and every component mapping (container, columns, gallery, live container, …). |
-| **[RSS](https://github.com/Canvasflow/feed/wiki/RSS)**           | The supported RSS structure and namespaces (Atom, Dublin Core, Syndication, Content, Media RSS, and the Canvasflow `cf:` extensions).                     |
+| Page                     | Description                                                                                                                                               |
+| :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[HTML](HTML)**         | How HTML elements are matched to Canvasflow components — text, images, galleries, video, audio, buttons, social embeds, tables, and container components. |
+| **[Mappings](Mappings)** | The `Params`/`Mapping` configuration model: filters, match modes, excludes, and every component mapping (container, columns, gallery, live container, …). |
+| **[RSS](RSS)**           | The supported RSS structure and namespaces (Atom, Dublin Core, Syndication, Content, Media RSS, and the Canvasflow `cf:` extensions).                     |
 
 ## Overview
 
