@@ -19,5 +19,6 @@
 
 - [Testing](Testing)
 - [Build & Publishing](Build-and-Publishing)
+- [Performance](Performance)
 - [Contributing](Contributing)
 - [Glossary](Glossary)
