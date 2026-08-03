@@ -2,7 +2,7 @@
 
 Every conversion produces `Component[]`. This page lists the component union, the shared shape, the full field reference for each type, and the type guards used to narrow them. All of these are defined in [`component.ts`](https://github.com/canvasflow/feed/blob/main/src/component/component.ts) and re-exported from the package root.
 
-← Back to [Home](Home.md) · Related: [HTML Mapping](HTML-Mapping.md) · [API Reference](API-Reference.md)
+← Back to [Home](Home) · Related: [HTML Mapping](HTML-Mapping) · [API Reference](API-Reference)
 
 ---
 
