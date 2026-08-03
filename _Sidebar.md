@@ -14,6 +14,8 @@
 - [HTML Mapping](HTML-Mapping)
 - [Custom Mappings](Custom-Mappings)
 - [Component Types](Component-Types)
+  - [Component type reference](Component-Types#component-type-reference)
+  - [Transient components](Component-Types#transient-components)
 
 **Operations**
 
